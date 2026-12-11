@@ -17,6 +17,7 @@ model Category {
   name String  @unique 
   description String? 
   products Product[]
+  isActive Boolean @default(true)
 }
 
 model Product {
